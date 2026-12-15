@@ -52,7 +52,8 @@ workflows:
       app_store_connect: juragan_asc_key
     environment:
       node: 22
-      xcode: latest
+      # Jangan "latest": Xcode 27 mewajibkan UIScene (Capacitor 8.5+), tanpa itu app crash saat dibuka.
+      xcode: 26.6
       ios_signing:
         provisioning_profiles:
           - profile: juragan_appstore
@@ -98,7 +99,8 @@ workflows:
     max_build_duration: 45
     environment:
       node: 22
-      xcode: latest
+      # Jangan "latest": Xcode 27 mewajibkan UIScene (Capacitor 8.5+), tanpa itu app crash saat dibuka.
+      xcode: 26.6
     scripts:
       - name: Pasang dependensi
         script: npm ci
