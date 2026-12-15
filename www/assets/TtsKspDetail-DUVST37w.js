@@ -1,0 +1,2 @@
+import t from"./TtsDetail-DDtz2Wrg.js";import{o,j as r}from"./index-C2lNqnDl.js";import"./ttsStatus-UPTXJo0r.js";import"./useBackNavigation-BktOwy_w.js";import"./navigationOrigin-Cc-tJtMJ.js";import"./KembalikanStokSheet-CebS6J3r.js";import"./imageCompress-C5QvPxHT.js";import"./fileUpload-BSkzZCFF.js";const u={__name:"TtsKspDetail",setup(p){return(m,e)=>(o(),r(t,{doctype:"TTS KSP"}))}};export{u as default};
+//# sourceMappingURL=TtsKspDetail-DUVST37w.js.map
