@@ -1,0 +1,2 @@
+import t from"./TtsDetail-CovGewdm.js";import{o,j as r}from"./index-CtTpzKJE.js";import"./ttsStatus-UPTXJo0r.js";import"./useBackNavigation-DcVnbgWl.js";import"./navigationOrigin-Cc-tJtMJ.js";import"./KembalikanStokSheet-DrZCvFCu.js";import"./imageCompress-C5QvPxHT.js";import"./fileUpload-N_MMa0AP.js";const l={__name:"TtsKspTpiDetail",setup(p){return(m,e)=>(o(),r(t,{doctype:"TTS KSP TPI"}))}};export{l as default};
+//# sourceMappingURL=TtsKspTpiDetail-ByhEuVDD.js.map
